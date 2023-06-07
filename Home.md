@@ -21,11 +21,10 @@ By optimizing the N-pair loss, the model learns to create embeddings that effect
 
 It's important to note that the specific details and variations of N-pair loss may differ based on the implementation or research paper, but the core idea remains consistent in terms of creating effective representations through positive and negative pairs.
 
-`           Positive Pair       Negative Pair
+            Positive Pair       Negative Pair
           (Similar Samples)   (Dissimilar Samples)
              /       \              /       \
         Anchor     Positive    Anchor     Negative
           |           |            |           |
         Embed       Embed        Embed       Embed
           |           |            |           |
-`
